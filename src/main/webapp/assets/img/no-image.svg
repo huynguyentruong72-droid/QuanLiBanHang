@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#EEF1F6"/>
+  <rect x="120" y="130" width="160" height="120" rx="12" fill="none" stroke="#B7C0D6" stroke-width="4"/>
+  <circle cx="160" cy="165" r="12" fill="#B7C0D6"/>
+  <path d="M120 235 L175 190 L215 220 L245 195 L280 235 Z" fill="#B7C0D6"/>
+  <text x="200" y="290" font-family="Arial, sans-serif" font-size="16" fill="#8891A8" text-anchor="middle">Chua co hinh anh</text>
+</svg>
